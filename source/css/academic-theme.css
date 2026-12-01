@@ -120,6 +120,8 @@ body:has(.academic-home) #menus .site-page:is(:hover, [aria-current])::after { w
 .profile-social { display: flex; justify-content: center; gap: 14px; margin: 17px 0 12px; }
 .profile-social a { display: grid; place-items: center; width: 36px; height: 36px; font-size: 22px; border-radius: 4px; }
 .profile-social a:hover { background: var(--academic-soft); }
+.profile-social .profile-cv { display: flex; align-items: center; justify-content: center; gap: 6px; width: auto; min-width: 44px; padding: 0 4px; font-size: 13px; font-weight: 700; }
+.profile-social .profile-cv i { font-size: 18px; }
 .academic-home .sidebar-player {
   width: 100%;
   margin: 12px auto 0;

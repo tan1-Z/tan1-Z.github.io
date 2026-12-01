@@ -19,6 +19,7 @@ comments: false
 <a href="mailto:peit879@gmail.com" aria-label="Email" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
 <a href="https://github.com/tan1-Z" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
 <a href="https://scholar.google.com/citations?user=0PstVWIAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i></a>
+<a class="profile-cv" href="/files/pei-tan-cv-cn.pdf?v=20261202" target="_blank" rel="noopener noreferrer" aria-label="CV (中文简历，PDF)" title="CV · 中文简历"><i class="far fa-file-pdf" aria-hidden="true"></i><span>CV</span></a>
 </nav>
 <section class="sidebar-player" aria-label="Music player">
 <div class="sidebar-player-head">
